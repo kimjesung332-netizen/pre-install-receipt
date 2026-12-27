@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimjesung332-netizen.github.io/pre-install-receipt/sitemap.xml

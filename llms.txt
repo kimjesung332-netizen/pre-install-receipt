@@ -1,0 +1,52 @@
+# 깔기 전 청구서 — AI가 ‘무료’라던 앱, 1년 청구서는 얼마인가
+
+> GenRank.com 2026-12-20 측정 주(방법론 v7.2)의 AI 답변 222편과 2026-12-26 공식 가격표를 대조해 30개 앱의 1년 청구액·무료 한도·해지 경로를 정리한 정적 웹사이트.
+
+- 출처: GenRank.com (2026-12-20 측정, API v2)
+- 핵심 발견: 30개 중 완전 무료(유료·광고 없음) 6개. ‘무료’라 말한 답 188/222편(84.7%), 금액까지 밝힌 답 39편(17.6%). 앱 이름이 나온 ‘무료’ 문장 336개 중 272개(81.0%)는 가격 언급 없음. 모델끼리 갈린 쌍 24쌍.
+- 가격 확인일: 2026-12-26 · 환율: 한국은행 2026-12-24 (USD 1 = ₩1,338.20, EUR 1 = ₩1,428.39)
+- GenRank 점수는 AI가 브랜드를 언급한 횟수·위치를 잰 값으로 제품 품질·판매 순위가 아니다.
+
+## 페이지
+- https://kimjesung332-netizen.github.io/pre-install-receipt/ — AI ‘무료’ 말과 공식 가격표의 어긋남, 앱 30개 1년 청구서 검색·필터
+- https://kimjesung332-netizen.github.io/pre-install-receipt/conflicts/ — 공식 가격표와 정면 충돌 5건, 모델끼리 갈린 24쌍
+- https://kimjesung332-netizen.github.io/pre-install-receipt/receipt/ — 앱을 골라 1년 청구서와 .ics 캘린더 알림 만들기
+- https://kimjesung332-netizen.github.io/pre-install-receipt/methodology/ — 표본·규칙·환율·GenRank API 갱신 구조
+- https://kimjesung332-netizen.github.io/pre-install-receipt/category/ai-chatbot/ — AI 챗봇 앱 5개 비교
+- https://kimjesung332-netizen.github.io/pre-install-receipt/category/budgeting/ — 가계부 앱 4개 비교
+- https://kimjesung332-netizen.github.io/pre-install-receipt/category/toeic/ — 토익 공부 앱 2개 비교
+- https://kimjesung332-netizen.github.io/pre-install-receipt/category/fitness/ — 운동 앱 4개 비교
+- https://kimjesung332-netizen.github.io/pre-install-receipt/category/meditation/ — 명상 앱 4개 비교
+- https://kimjesung332-netizen.github.io/pre-install-receipt/category/photo/ — 사진 편집 앱 3개 비교
+- https://kimjesung332-netizen.github.io/pre-install-receipt/category/notes/ — 메모 앱 4개 비교
+- https://kimjesung332-netizen.github.io/pre-install-receipt/category/cloud/ — 클라우드 저장소 앱 4개 비교
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/santa/ — 산타 (산타토익) 1년 청구액 ₩1,788,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/claude/ — Claude 1년 청구액 ₩396,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/chatgpt/ — ChatGPT 1년 청구액 ₩348,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/perplexity/ — Perplexity AI 1년 청구액 ₩348,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/calm/ — Calm 1년 청구액 ₩240,720 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/headspace/ — Headspace 1년 청구액 ₩208,596 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/notion/ — Notion 1년 청구액 ₩192,696 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/strava/ — Strava 1년 청구액 ₩192,540 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/insight-timer/ — Insight Timer 1년 청구액 ₩160,428 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/microsoft-copilot/ — Microsoft Copilot 1년 청구액 ₩150,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/microsoft-onenote/ — Microsoft OneNote 1년 청구액 ₩150,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/onedrive/ — OneDrive 1년 청구액 ₩150,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/photopea/ — Photopea 1년 청구액 ₩137,124 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/planfit/ — 플랜핏 1년 청구액 ₩130,800 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/canva/ — 캔바 (Canva) 1년 청구액 ₩118,800 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/google-gemini/ — Google Gemini 1년 청구액 ₩90,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/mabo/ — 마보 (mabo) 1년 청구액 ₩70,800 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/hevy/ — Hevy 1년 청구액 ₩48,012 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/pyeonhan-gagyebu/ — 편한가계부 1년 청구액 ₩34,800 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/weple/ — 위플 가계부 1년 청구액 ₩30,000 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/google-one/ — 구글원 (Google One) 1년 청구액 ₩28,800 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/naver-mybox/ — 네이버 MYBOX 1년 청구액 ₩19,800 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/icloud-plus/ — iCloud+ 1년 청구액 ₩13,200 (월간 결제×12)
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/apple-notes/ — Apple Notes (애플 메모) 1년 청구액 ₩0
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/gimp/ — GIMP 1년 청구액 ₩0
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/google-keep/ — Google Keep 1년 청구액 ₩0
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/nike-training-club/ — 나이키 트레이닝 클럽 (NTC) 1년 청구액 ₩0
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/banksalad/ — 뱅크샐러드 1년 청구액 ₩0
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/toss/ — 토스 1년 청구액 ₩0
+- https://kimjesung332-netizen.github.io/pre-install-receipt/app/hackers-toeic/ — 해커스토익 1년 청구액 ₩0

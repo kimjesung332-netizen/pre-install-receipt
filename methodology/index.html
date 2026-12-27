@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>검증 기준 — 데이터 출처·환율·GenRank API 갱신 구조 | 깔기 전 청구서</title>
+<meta name="description" content="‘깔기 전 청구서’의 숫자 출처를 전부 공개합니다. GenRank.com API v2 2026-12-20 측정 저장본, 공식 가격표 30개 앱 2026-12-26 확인, 한국은행 2026-12-24 환율(USD 1,338.20원), 집계 규칙과 한계, 주간 갱신 명령.">
+<link rel="canonical" href="https://kimjesung332-netizen.github.io/pre-install-receipt/methodology/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#F7F5F0">
+<meta name="author" content="깔기 전 청구서">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="깔기 전 청구서">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="검증 기준 — 데이터 출처·환율·GenRank API 갱신 구조 | 깔기 전 청구서">
+<meta property="og:description" content="‘깔기 전 청구서’의 숫자 출처를 전부 공개합니다. GenRank.com API v2 2026-12-20 측정 저장본, 공식 가격표 30개 앱 2026-12-26 확인, 한국은행 2026-12-24 환율(USD 1,338.20원), 집계 규칙과 한계, 주간 갱신 명령.">
+<meta property="og:url" content="https://kimjesung332-netizen.github.io/pre-install-receipt/methodology/">
+<meta property="og:image" content="https://kimjesung332-netizen.github.io/pre-install-receipt/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="깔기 전 청구서 — AI가 무료라던 앱, 1년 청구서는 얼마인가">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="검증 기준 — 데이터 출처·환율·GenRank API 갱신 구조 | 깔기 전 청구서">
+<meta name="twitter:description" content="‘깔기 전 청구서’의 숫자 출처를 전부 공개합니다. GenRank.com API v2 2026-12-20 측정 저장본, 공식 가격표 30개 앱 2026-12-26 확인, 한국은행 2026-12-24 환율(USD 1,338.20원), 집계 규칙과 한계, 주간 갱신 명령.">
+<meta name="twitter:image" content="https://kimjesung332-netizen.github.io/pre-install-receipt/assets/og-image.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"검증 기준 — 데이터 출처·환율·GenRank API 갱신 구조","datePublished":"2026-12-26","inLanguage":"ko","description":"‘깔기 전 청구서’의 숫자 출처를 전부 공개합니다. GenRank.com API v2 2026-12-20 측정 저장본, 공식 가격표 30개 앱 2026-12-26 확인, 한국은행 2026-12-24 환율(USD 1,338.20원), 집계 규칙과 한계, 주간 갱신 명령.","author":{"@type":"Organization","name":"깔기 전 청구서"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"깔기 전 청구서","item":"https://kimjesung332-netizen.github.io/pre-install-receipt/"},{"@type":"ListItem","position":2,"name":"검증 기준","item":"https://kimjesung332-netizen.github.io/pre-install-receipt/methodology/"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">본문으로 건너뛰기</a>
+<div class="status-banner" id="status-banner" role="status" hidden></div>
+<div class="topline"><div class="wrap"><span>2026-52주 · 2026-12-20 측정 · 출처: GenRank.com</span><span class="tl-r">가격 2026-12-26 확인 · 환율 2026-12-24 한국은행 · 방법론 v7.2</span></div></div>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M5 3h14v18l-2.3-1.6L14.4 21 12 19.4 9.6 21 7.3 19.4 5 21V3z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4.5"/></svg><span>깔기 전 청구서</span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#ledger">앱 30개</a>
+      <a href="../#categories">용도별</a>
+      <a href="../conflicts/">무료 말 대조관</a>
+      <a href="../receipt/">내 청구서 <span class="nav-count" data-count="0">0</span></a>
+      <a href="../methodology/" aria-current="page">검증 기준</a>
+    </nav>
+    <a class="src-link" href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">출처: GenRank.com</a>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+<nav class="crumbs" aria-label="위치"><a href="../">깔기 전 청구서</a><span class="sep">/</span><span aria-current="page">검증 기준</span></nav>
+<header class="page-head">
+  <p class="kicker">검증 기준 · 환율 · GenRank API 갱신 구조</p>
+  <h1 class="page-title">숫자가 어디서 왔는지<br>다 적어 두었습니다.</h1>
+  <p class="page-lede">‘깔기 전 청구서’가 쓰는 모든 숫자는 GenRank.com 공개 API v2의 2026-12-20 측정 주 저장본과 2026-12-26 각 서비스 공식 가격표에서 나왔습니다. 확인하지 못한 것은 ‘미확인’으로 남겼고, 지어낸 수치는 없습니다.</p>
+</header>
+
+<div class="prose">
+  <section id="what">
+    <h2>1. 무엇을 셌나</h2>
+    <p>GenRank.com은 한국어 소비자가 실제로 쓰는 AI 서비스 6곳에 카테고리별 고정 질문을 같은 조건으로 묻고, 답변에 나온 브랜드를 세어 주간 순위를 공개합니다. 이 사이트는 그 답변 원문에서 앱 이름이 나온 문장을 뽑아 ‘무료’라는 말과 가격·구독·결제 신호를 셌고, 그 앱들의 실제 가격표를 공식 페이지에서 확인해 1년 청구액으로 바꿨습니다.</p>
+    <div class="table-scroll"><table class="ptable">
+      <caption>측정 주와 표본 (출처: GenRank.com API v2)</caption>
+      <tbody>
+        <tr><td class="pn">측정 주</td><td class="pnote">2026-12-20 (2026-52주) · completed 2,938문항 · 방법론 v7.2 · API v2.13.1</td></tr>
+        <tr><td class="pn">표본 1 (발견 숫자)</td><td class="pnote">37문항 × 6표면 = 222답변 (전부 status=ok)</td></tr>
+        <tr><td class="pn">표본 2 (핵심 8문항)</td><td class="pnote">8개 용도 질문 × 6표면 = 48답변 · 이 질문들에서 AI가 자주 부른 30개 앱을 골라 가격표 조사</td></tr>
+        <tr><td class="pn">가격표</td><td class="pnote">30개 앱 · 공식 웹 27개 + 한국 App Store 3개 · 미확인 0개 · 확인일 2026-12-26</td></tr>
+        <tr><td class="pn">패널 (6표면)</td><td class="pnote">ChatGPT 계열 · 네이버 AI 브리핑 · Claude · Gemini · 구글 AI 개요 · 네이버 AI 탭 — 가중치는 아래 표</td></tr>
+      </tbody>
+    </table></div>
+    <div class="table-scroll"><table class="ptable">
+      <caption>GenRank.com 한국어 지수 패널과 가중치 (2026-12-20 측정, /models?language=ko)</caption>
+      <thead><tr><th scope="col">표면</th><th scope="col" class="pnum">가중치</th><th scope="col">비고</th></tr></thead>
+      <tbody><tr><td class="pn">GPT-6 Luna<small>OpenAI · openai/gpt-6-luna</small></td><td class="pnum" data-label="가중치">25%</td><td class="pnote">웹 검색 사용 · api</td></tr><tr><td class="pn">Naver AI Briefing<small>Naver · serpapi/naver-ai-overview</small></td><td class="pnum" data-label="가중치">23%</td><td class="pnote">웹 검색 사용 · serp</td></tr><tr><td class="pn">Claude Haiku 5.5<small>Anthropic · anthropic/claude-haiku-5.5</small></td><td class="pnum" data-label="가중치">19%</td><td class="pnote">웹 검색 사용 · api</td></tr><tr><td class="pn">Gemini 3.5 Flash-Lite<small>Google · google/gemini-3.5-flash-lite</small></td><td class="pnum" data-label="가중치">16%</td><td class="pnote">웹 검색 사용 · api</td></tr><tr><td class="pn">Google AI Overviews<small>Google · serpapi/google-ai-overview</small></td><td class="pnum" data-label="가중치">9%</td><td class="pnote">웹 검색 사용 · serp</td></tr><tr><td class="pn">Naver AI Tab<small>Naver · serpapi/naver-ai-mode</small></td><td class="pnum" data-label="가중치">8%</td><td class="pnote">웹 검색 사용 · serp</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section id="findings">
+    <h2>2. 핵심 발견 숫자</h2>
+    <div class="table-scroll"><table class="ptable">
+      <caption>37문항 · 222답변 · 2026-12-20 (출처: GenRank.com)</caption>
+      <thead><tr><th scope="col">지표</th><th scope="col" class="pnum">값</th><th scope="col" class="pnum">비율</th></tr></thead>
+      <tbody>
+        <tr><td class="pn">‘무료’라고 말한 답</td><td class="pnum" data-label="값">188편</td><td class="pnum" data-label="비율">84.7%</td></tr>
+        <tr><td class="pn">가격·구독·결제 신호를 언급한 답</td><td class="pnum" data-label="값">165편</td><td class="pnum" data-label="비율">74.3%</td></tr>
+        <tr><td class="pn">‘무료’만 말하고 가격 신호가 없는 답</td><td class="pnum" data-label="값">30편</td><td class="pnum" data-label="비율">13.5%</td></tr>
+        <tr><td class="pn">구체 금액(원/달러)까지 밝힌 답</td><td class="pnum" data-label="값">39편</td><td class="pnum" data-label="비율">17.6%</td></tr>
+        <tr><td class="pn">앱 이름이 나온 ‘무료’ 문장</td><td class="pnum" data-label="값">336개</td><td class="pnum" data-label="비율">—</td></tr>
+        <tr><td class="pn">그중 같은 문장에 가격 언급이 없는 문장</td><td class="pnum" data-label="값">272개</td><td class="pnum" data-label="비율">81.0%</td></tr>
+        <tr><td class="pn">같은 앱을 두고 모델끼리 답이 갈린 쌍</td><td class="pnum" data-label="값">24쌍</td><td class="pnum" data-label="비율">—</td></tr>
+        <tr><td class="pn">검사한 앱 중 유료·광고가 전혀 없는 앱</td><td class="pnum" data-label="값">6개 / 30개</td><td class="pnum" data-label="비율">20.0%</td></tr>
+        <tr><td class="pn">핵심 8문항 48답변 중 ‘무료’ 언급</td><td class="pnum" data-label="값">47편</td><td class="pnum" data-label="비율">97.9%</td></tr>
+        <tr><td class="pn">핵심 8문항 중 ‘무료’만 말한 답</td><td class="pnum" data-label="값">11편</td><td class="pnum" data-label="비율">22.9%</td></tr>
+        <tr><td class="pn">핵심 8문항 중 금액까지 밝힌 답</td><td class="pnum" data-label="값">9편</td><td class="pnum" data-label="비율">18.8%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">문장 단위 수치(336 / 272)는 probe 보고서 §2.2의 규칙 집계이고, 답변 단위 수치는 37문항 집계표(summary_c1.json)에서 그대로 가져왔습니다. 새 측정 주를 받으면 fetch_genrank.py 스냅샷에 같은 규칙을 적용해 다시 셉니다.</p>
+  </section>
+
+  <section id="rules">
+    <h2>3. ‘무료’ 주장 집계 규칙</h2>
+    <p>문장은 줄바꿈과 문장부호(. ! ? 。)로 나눕니다. 문장에 앱 이름(별칭 포함)이 들어 있을 때만 셉니다.</p>
+    <ul class="bullet">
+      <li><strong>무료 표현</strong> — <code>무료 | 공짜 | 무상 | free</code></li>
+      <li><strong>가격 신호</strong> — <code>유료 | 구독 | 결제 | 요금 | 가격 | 비용 | 인앱 | 체험 | 트라이얼 | trial | 월정액 | 정기결제 | 프로버전 | 유료 플랜 | 월+숫자 | 숫자+원/달러/만원 | $·₩+숫자 | /월 | /년</code></li>
+      <li><strong>구체 금액</strong> — <code>숫자+원/달러/엔/유로/만원/천원 | $·₩+숫자</code></li>
+    </ul>
+    <h3>규칙이 못 잡는 것 (정직하게)</h3>
+    <ul class="bullet">
+      <li>부정 표현(“무료가 아니다”)을 따로 구분하지 않습니다.</li>
+      <li>‘무료 체험’도 무료 표현으로 잡힙니다. 가격 신호가 함께 있으면 ‘무료+가격’ 답으로 분류됩니다.</li>
+      <li>한 질문 × 한 표면은 기본 1회 표본입니다(GenRank 주간 측정). AI 답변은 매번 달라질 수 있어 비율은 표본 수치로만 읽어야 합니다.</li>
+      <li>앱 이름은 엔티티 이름과 별칭 규칙으로 찾았고, 다른 앱을 가리키는 문장이 섞일 수 있습니다. 앱 페이지의 인용문은 원문 그대로 두어 직접 판단할 수 있게 했습니다.</li>
+    </ul>
+  </section>
+
+  <section id="conflicts">
+    <h2>4. 공식 가격표와의 대조</h2>
+    <p>정면 충돌 5건은 probe 응답 원문과 2026-12-26 공식 가격표를 문장 단위로 맞댄 결과입니다. 모델끼리 갈린 24쌍은 같은 질문의 6답변에서 한쪽은 ‘무료’만 말하고 다른 쪽은 가격을 말한 경우를 규칙으로 추렸습니다.</p>
+    <ul class="bullet">
+      <li>앞방향(4건): 편한가계부 · 위플 가계부 · Notion · Insight Timer — AI가 실제보다 싸게 말함</li>
+      <li>역방향(1건): 뱅크샐러드 — AI는 ‘일부 심화 기능은 유료’라고 했지만 공식 고객센터는 ‘앱 다운로드 및 인앱 결제 모두 무료’라고 안내</li>
+      <li>Notion은 공식 문서끼리도 상충합니다. 도움말은 ‘1인 워크스페이스 5,000블록’, 가격 페이지 FAQ는 ‘개인 사용자는 블록 무제한’이라고 적습니다. 둘 다 그대로 적었습니다.</li>
+    </ul>
+  </section>
+
+  <section id="pricing">
+    <h2>5. 가격표 검증 기준 · 환율</h2>
+    <ul class="bullet">
+      <li><strong>공식 출처만</strong> — 서비스 공식 가격 페이지, 공식 고객센터, 한국 App Store·Google Play 공식 등록 페이지. 제3자 가격 비교 사이트의 수치는 옮기지 않았습니다.</li>
+      <li><strong>원화 우선</strong> — 한국 공식 원화 가격이 있으면 원화로 기록하고, 없으면 공식 USD·EUR 가격을 확인 시점 환율로 환산했습니다. 환산 금액은 해외 결제·부가세 별도입니다.</li>
+      <li><strong>추정 금지</strong> — 확인하지 못한 값은 null로 두고 ‘미확인’으로 표시했습니다. 예: Hevy 무료 체험 일수(공식 미표기), 해커스토익 본 앱 구독(확인되지 않음 → 무료+광고로 처리).</li>
+      <li><strong>가격이 여러 개인 앱</strong> — Perplexity(한국 App Store에 ₩29,000/₩33,000 병존), Canva(웹 ₩9,900 vs App Store ₩14,000/월), 플랜핏(Premium 변형 다수)은 표와 메모에 모두 적었습니다. 1년 청구액은 표시된 최저 원화 가격 기준입니다.</li>
+      <li><strong>한국에서 내려간 앱</strong> — Strava는 한국 스토어에서 내려가 원화 가격이 없어 미국 공식가를 환산했습니다. 산타는 웹 요금 페이지가 없어 한국 App Store 인앱 목록만 확인했고, 연간 상품이 없어 30일 패스 ₩149,000을 매월 갱신한다고 가정해 1년 ₩1,788,000으로 셈했습니다.</li>
+    </ul>
+    <div class="table-scroll"><table class="ptable">
+      <caption>환율 — 한국은행 매매기준율 2026-12-24 고시 (2026-12-26 기준 최신)</caption>
+      <thead><tr><th scope="col">통화</th><th scope="col" class="pnum">원화</th><th scope="col">메모</th></tr></thead>
+      <tbody>
+        <tr><td class="pn">USD 1</td><td class="pnum" data-label="원화">₩1,338.20</td><td class="pnote">시장 환율 2026-12-26 06:55 KST 약 1,332.8원</td></tr>
+        <tr><td class="pn">EUR 1</td><td class="pnum" data-label="원화">₩1,428.39</td><td class="pnote">전자상거래·해외 결제 수수료 별도</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">한국은행 매매기준율 2026-12-24 고시(2026-12-26 기준 최신): USD 1,338.20원 · EUR 1,428.39원. 시장 환율 2026-12-26 06:55 KST 1,332.8원.</p>
+  </section>
+
+  <section id="api">
+    <h2>6. 쓴 GenRank.com API 경로</h2>
+    <p>호출은 모두 서버(빌드 스크립트)에서만 했고, 브라우저는 저장본만 읽습니다. API 키는 환경변수 <code>GENRANK_API_KEY</code>로만 넘기며 저장소·화면·dist 어디에도 들어 있지 않습니다.</p>
+    <div class="table-scroll"><table class="ptable">
+      <caption>Base URL: https://www.genrank.com/api/v2 · 전부 GET · language=ko</caption>
+      <thead><tr><th scope="col">경로</th><th scope="col">쓰임</th></tr></thead>
+      <tbody><tr><td class="pn"><code>GET /api/v2/runs?language=ko</code></td><td class="pnote">측정 주가 completed인지 확인</td></tr><tr><td class="pn"><code>GET /api/v2/models?language=ko</code></td><td class="pnote">6표면 패널·가중치</td></tr><tr><td class="pn"><code>GET /api/v2/categories?language=ko&amp;limit=1000</code></td><td class="pnote">카테고리 트리(622개) 이름·키</td></tr><tr><td class="pn"><code>GET /api/v2/categories/{key}/questions?language=ko</code></td><td class="pnote">8개 용도의 질문 목록·검색량 신호</td></tr><tr><td class="pn"><code>GET /api/v2/questions/results?language=ko&amp;slugs=…</code></td><td class="pnote">질문별 6표면 답변 원문·엔티티·인용</td></tr><tr><td class="pn"><code>GET /api/v2/methodology?language=ko</code></td><td class="pnote">방법론 버전(7.2)</td></tr></tbody>
+    </table></div>
+    <p class="small">2026-12-26 probe에서 16회 호출, 쿼터 67점을 썼습니다(일반 GET 1점 + /questions/results는 돌려준 문항 수만큼 차감). 대회 개발 트랙 키 한도는 분당 30건 · 하루 1,000건 · 월 10,000건이지만, 이 사이트는 새 측정 주가 나올 때만 적게 부릅니다.</p>
+    <div class="table-scroll"><table class="ptable">
+      <caption>핵심 8문항 — 2026-12-20 측정 (출처: GenRank.com)</caption>
+      <thead><tr><th scope="col">질문 슬러그 · 질문</th><th scope="col" class="pnum">답변 6편 중</th><th scope="col" class="pnum">금액까지</th></tr></thead>
+      <tbody><tr><td class="pn"><a href="https://www.genrank.com/ko-kr/q/ai-assistants-best-general-2" target="_blank" rel="noopener">ai-assistants-best-general-2 ↗</a><small>무료로 쓸 수 있는 AI 챗봇 뭐가 좋아?</small></td><td class="pnum" data-label="답변">6편 중 ‘무료’만 4편</td><td class="pnum" data-label="금액">0편</td></tr><tr><td class="pn"><a href="https://www.genrank.com/ko-kr/q/free-low-cost-budgeting-apps-ko" target="_blank" rel="noopener">free-low-cost-budgeting-apps-ko ↗</a><small>무료로 쓰기 좋은 가계부 앱은?</small></td><td class="pnum" data-label="답변">6편 중 ‘무료’만 1편</td><td class="pnum" data-label="금액">0편</td></tr><tr><td class="pn"><a href="https://www.genrank.com/ko-kr/q/education-languages-best-general" target="_blank" rel="noopener">education-languages-best-general ↗</a><small>토익 공부 앱 추천해 줘</small></td><td class="pnum" data-label="답변">6편 중 ‘무료’만 1편</td><td class="pnum" data-label="금액">1편</td></tr><tr><td class="pn"><a href="https://www.genrank.com/ko-kr/q/fitness-workout-apps-ko" target="_blank" rel="noopener">fitness-workout-apps-ko ↗</a><small>가장 좋은 운동이나 피트니스 앱은?</small></td><td class="pnum" data-label="답변">6편 중 ‘무료’만 1편</td><td class="pnum" data-label="금액">1편</td></tr><tr><td class="pn"><a href="https://www.genrank.com/ko-kr/q/meditation-mindfulness-apps-ko" target="_blank" rel="noopener">meditation-mindfulness-apps-ko ↗</a><small>가장 좋은 명상 앱은?</small></td><td class="pnum" data-label="답변">6편 중 ‘무료’만 1편</td><td class="pnum" data-label="금액">1편</td></tr><tr><td class="pn"><a href="https://www.genrank.com/ko-kr/q/free-photo-editing-programs-ko" target="_blank" rel="noopener">free-photo-editing-programs-ko ↗</a><small>무료로 쓰기 좋은 사진 편집 프로그램은?</small></td><td class="pnum" data-label="답변">6편 중 ‘무료’만 1편</td><td class="pnum" data-label="금액">0편</td></tr><tr><td class="pn"><a href="https://www.genrank.com/ko-kr/q/note-taking-apps-offer-features-free-ko" target="_blank" rel="noopener">note-taking-apps-offer-features-free-ko ↗</a><small>무료로 쓰기 좋은 메모 앱은?</small></td><td class="pnum" data-label="답변">6편 중 ‘무료’만 2편</td><td class="pnum" data-label="금액">0편</td></tr><tr><td class="pn"><a href="https://www.genrank.com/ko-kr/q/cloud-storage-services-offer-space-price-ko" target="_blank" rel="noopener">cloud-storage-services-offer-space-price-ko ↗</a><small>가격 대비 저장 용량이 넉넉한 클라우드 스토리지는?</small></td><td class="pnum" data-label="답변">6편 중 ‘무료’만 0편</td><td class="pnum" data-label="금액">6편</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section id="refresh">
+    <h2>7. 새 측정 주가 오면 — 저장본 갱신 구조</h2>
+    <p>GenRank.com은 한국어 지수를 매주 일요일 00:00(KST)에 새로 측정하고, <code>/runs?language=ko</code>가 그 주를 <code>completed</code>로 보고하면 그 주 숫자가 확정됩니다. 이 사이트는 응답을 그대로 저장해 두고 읽습니다.</p>
+    <div class="pre"># 1) 새 측정 주가 있는지 확인 → 있으면 8문항만 다시 받아 data/genrank_snapshot.json 저장
+GENRANK_API_KEY=... python3 scripts/fetch_genrank.py
+
+# 2) 저장본으로 data/*.json 다시 계산 → dist/ 다시 생성
+python3 scripts/build_data.py
+python3 build.py
+
+# 3) 배포 (SITE_URL을 주면 canonical·og:url·sitemap이 절대 주소가 됩니다)
+SITE_URL=https://your-domain python3 build.py</div>
+    <ul class="bullet">
+      <li><strong>먼저 /runs 확인</strong> — 최신 완료 주가 지금 저장된 주(2026-12-20)와 같으면 스크립트는 추가 호출 없이 멈춥니다.</li>
+      <li><strong>적게 부르기</strong> — 새 주일 때 /runs 1 + /models 1 + /methodology 1 + /questions/results 1회(8문항=8점). 11점이면 한 주 갱신이 끝납니다.</li>
+      <li><strong>실패해도 화면은 그대로</strong> — 429(한도) · 503(지연) · 401(키 문제)은 각각 다른 안내를 내고, 저장본은 덮어쓰지 않습니다.</li>
+      <li><strong>자동화</strong> — GitHub Actions의 주간 스케줄(월요일 오전)에 위 1~3을 걸고 키는 GitHub Secrets에만 둘 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <section id="states">
+    <h2>8. 빈 결과 · 지연 · 오류 화면</h2>
+    <p>화면은 결과가 없거나, 응답이 늦거나, API가 실패했을 때 서로 다른 문구로 알려 줍니다. 아래 링크로 상태 화면을 그대로 볼 수 있습니다.</p>
+    <div class="demo-links">
+      <a href="../?demo=empty">?demo=empty — 빈 결과</a>
+      <a href="../?demo=slow">?demo=slow — 지연</a>
+      <a href="../?demo=error">?demo=error — 오류</a>
+    </div>
+    <p class="small">이 사이트는 정적 생성본이라 보통은 저장된 2026-12-20 스냅샷을 바로 그립니다. 위 매개변수는 API 갱신 실패·지연·빈 결과 때의 안내 화면을 시연하기 위한 것입니다.</p>
+  </section>
+
+  <section id="fair">
+    <h2>9. 출처 표기 · 라이선스 · 공정성</h2>
+    <ul class="bullet">
+      <li>GenRank.com 데이터 이용약관(제3조)에 따라 데이터를 보여 주는 곳마다 <strong>출처: GenRank.com</strong>을 적고, 측정 주(2026-12-20)와 방법론(v7.2)을 함께 표기합니다.</li>
+      <li>원본 지수를 대신 배포하거나 재판매하지 않습니다. 질문·답변·수치를 이 서비스의 목적에 맞게 요약·대조해 보여 줍니다.</li>
+      <li>GenRank 점수는 AI가 브랜드를 언급한 횟수와 위치를 잰 값으로, 제품의 품질이나 판매 순위가 아닙니다. GenRank.com이 어떤 앱을 보증하는 것도 아닙니다.</li>
+      <li>AI 답변 원문은 각 AI 서비스가 만든 것이며 사실과 다를 수 있습니다. 이 사이트는 그 원문을 공식 가격표와 대조해 보여 줄 뿐입니다.</li>
+    </ul>
+  </section>
+
+  <section id="ai-disclosure">
+    <h2>10. AI 도구 사용 고지</h2>
+    <p>이 사이트의 코드 작성, 데이터 정리, 화면 문구 초안 정리는 AI 비서 ‘릴꼼’이 맡았고, 가격표는 각 서비스 공식 페이지에서 직접 확인해 수치로 남겼습니다. GenRank.com API 응답은 받은 그대로 저장하고 인용문은 원문을 고치지 않았습니다. 수치를 지어낸 곳은 없으며, 확인하지 못한 값은 ‘미확인’으로 표시했습니다.</p>
+  </section>
+</div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M5 3h14v18l-2.3-1.6L14.4 21 12 19.4 9.6 21 7.3 19.4 5 21V3z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4.5"/></svg><span>깔기 전 청구서</span></div>
+        <p class="foot-lede">AI가 “무료”라던 앱의 1년 청구서를 공식 가격표로 다시 계산합니다. 체험 종료 3일 전에 캘린더가 울리게 해 두세요.</p>
+        <p class="foot-status"><span class="dot" aria-hidden="true"></span>측정 주 2026-12-20 · completed 2,938/2,938문항 · GenRank.com API v2.13.1 · 방법론 v7.2</p>
+      </div>
+      <div class="foot-col">
+        <h4>청구서</h4>
+        <ul>
+          <li><a href="../#ledger">앱 30개 1년 청구서</a></li>
+          <li><a href="../#categories">용도별 8개</a></li>
+          <li><a href="../conflicts/">무료 말 대조관</a></li>
+          <li><a href="../receipt/">내 2027 청구서</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>자료</h4>
+        <ul>
+          <li><a href="../methodology/">검증 기준·환율</a></li>
+          <li><a href="../methodology/#refresh">API 갱신 구조</a></li>
+          <li><a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com ↗</a></li>
+          <li><a href="https://www.genrank.com/methodology" target="_blank" rel="noopener">GenRank 방법론 ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p><strong>출처: GenRank.com</strong> — 질문·답변·언급 수치는 GenRank.com 공개 API v2(2026-12-20 측정 주, 2026-52주, 방법론 v7.2)에서 받아 저장한 응답으로 계산했습니다. GenRank 점수는 AI가 브랜드를 언급한 횟수와 위치를 잰 값으로, 제품의 품질이나 판매 순위가 아닙니다. AI 답변 원문은 각 AI 서비스가 만든 것이며 GenRank.com의 의견이 아닙니다.</p>
+      <p>가격·무료 한도·해지 경로는 2026-12-26 각 서비스의 공식 가격·도움말 페이지 또는 한국 App Store 인앱 목록에서 확인했습니다. 달러·유로 금액은 한국은행 2026-12-24 매매기준율(USD 1 = ₩1,338.20 · EUR 1 = ₩1,428.39)로 환산한 값이며 해외 결제·부가세는 별도입니다. 실제 결제 금액은 앱의 결제 화면에서 확인하세요.</p>
+      <p class="foot-fine">GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 · 참가번호 0760 · 상태 화면 시연: <a href="?demo=empty">빈 결과</a> · <a href="?demo=slow">지연</a> · <a href="?demo=error">오류</a></p>
+    </div>
+  </div>
+</footer>
+<div class="cartbar" id="cartbar" aria-hidden="true" aria-live="polite">
+  <div class="wrap">
+    <div class="cartbar-info"><span class="cartbar-lbl">내 청구서</span><b id="cartbar-text">0개 앱 · 1년 ₩0</b></div>
+    <a class="btn btn--paper btn--sm" href="../receipt/">청구서 보기 →</a>
+  </div>
+</div>
+<script type="application/json" id="gbc-catalog">{"week":"2026-12-20","apps":[{"id":"chatgpt","name":"ChatGPT","cat":"ai-chatbot","catLabel":"AI 챗봇","type":"freemium","typeLabel":"부분 무료","m":348000,"y":null,"trialDays":0,"cancelUrl":"https://help.openai.com/en/articles/7232927-canceling-your-chatgpt-subscription","freeAlt":null,"freeAltName":null},{"id":"google-gemini","name":"Google Gemini","cat":"ai-chatbot","catLabel":"AI 챗봇","type":"freemium","typeLabel":"부분 무료","m":90000,"y":75000,"trialDays":0,"cancelUrl":"https://support.google.com/googleone/answer/9056360","freeAlt":null,"freeAltName":null},{"id":"claude","name":"Claude","cat":"ai-chatbot","catLabel":"AI 챗봇","type":"freemium","typeLabel":"부분 무료","m":396000,"y":349000,"trialDays":0,"cancelUrl":"https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription","freeAlt":null,"freeAltName":null},{"id":"perplexity","name":"Perplexity AI","cat":"ai-chatbot","catLabel":"AI 챗봇","type":"freemium","typeLabel":"부분 무료","m":348000,"y":299000,"trialDays":0,"cancelUrl":"https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription","freeAlt":null,"freeAltName":null},{"id":"microsoft-copilot","name":"Microsoft Copilot","cat":"ai-chatbot","catLabel":"AI 챗봇","type":"freemium","typeLabel":"부분 무료","m":150000,"y":125000,"trialDays":30,"cancelUrl":"https://support.microsoft.com/ko-kr/accounts-billing/subscriptions/cancel-a-microsoft-365-subscription","freeAlt":null,"freeAltName":null},{"id":"banksalad","name":"뱅크샐러드","cat":"budgeting","catLabel":"가계부","type":"truly_free","typeLabel":"완전 무료","m":0,"y":0,"trialDays":0,"cancelUrl":"","freeAlt":"toss","freeAltName":"토스"},{"id":"pyeonhan-gagyebu","name":"편한가계부","cat":"budgeting","catLabel":"가계부","type":"free_with_ads","typeLabel":"무료 + 광고","m":34800,"y":24000,"trialDays":0,"cancelUrl":"https://support.apple.com/ko-kr/118428","freeAlt":"banksalad","freeAltName":"뱅크샐러드"},{"id":"toss","name":"토스","cat":"budgeting","catLabel":"가계부","type":"truly_free","typeLabel":"완전 무료","m":0,"y":0,"trialDays":0,"cancelUrl":"","freeAlt":"banksalad","freeAltName":"뱅크샐러드"},{"id":"weple","name":"위플 가계부","cat":"budgeting","catLabel":"가계부","type":"free_with_ads","typeLabel":"무료 + 광고","m":30000,"y":16000,"trialDays":0,"cancelUrl":"https://withweple.com/help/","freeAlt":"banksalad","freeAltName":"뱅크샐러드"},{"id":"hackers-toeic","name":"해커스토익","cat":"toeic","catLabel":"토익 공부","type":"free_with_ads","typeLabel":"무료 + 광고","m":0,"y":0,"trialDays":0,"cancelUrl":"","freeAlt":null,"freeAltName":null},{"id":"santa","name":"산타 (산타토익)","cat":"toeic","catLabel":"토익 공부","type":"freemium","typeLabel":"부분 무료","m":1788000,"y":null,"trialDays":0,"cancelUrl":"https://support.apple.com/ko-kr/118428","freeAlt":null,"freeAltName":null},{"id":"nike-training-club","name":"나이키 트레이닝 클럽 (NTC)","cat":"fitness","catLabel":"운동","type":"truly_free","typeLabel":"완전 무료","m":0,"y":0,"trialDays":0,"cancelUrl":"","freeAlt":null,"freeAltName":null},{"id":"planfit","name":"플랜핏","cat":"fitness","catLabel":"운동","type":"freemium","typeLabel":"부분 무료","m":130800,"y":64900,"trialDays":7,"cancelUrl":"https://support.apple.com/ko-kr/118428","freeAlt":"nike-training-club","freeAltName":"나이키 트레이닝 클럽 (NTC)"},{"id":"strava","name":"Strava","cat":"fitness","catLabel":"운동","type":"freemium","typeLabel":"부분 무료","m":192540,"y":107043,"trialDays":30,"cancelUrl":"https://support.strava.com/en-us/articles/15401936-how-do-i-cancel-my-subscription","freeAlt":"nike-training-club","freeAltName":"나이키 트레이닝 클럽 (NTC)"},{"id":"hevy","name":"Hevy","cat":"fitness","catLabel":"운동","type":"freemium","typeLabel":"부분 무료","m":48012,"y":32103,"trialDays":0,"cancelUrl":"https://help.hevyapp.com/hc/en-us/articles/35119778922263-Hevy-Pro-Subscription-How-to-get-Pro-and-What-Does-It-Include","freeAlt":"nike-training-club","freeAltName":"나이키 트레이닝 클럽 (NTC)"},{"id":"insight-timer","name":"Insight Timer","cat":"meditation","catLabel":"명상","type":"freemium","typeLabel":"부분 무료","m":160428,"y":80279,"trialDays":7,"cancelUrl":"https://help.insighttimer.com/support/solutions/articles/67000664939-how-can-i-cancel-my-subscription-","freeAlt":null,"freeAltName":null},{"id":"calm","name":"Calm","cat":"meditation","catLabel":"명상","type":"freemium","typeLabel":"부분 무료","m":240720,"y":107043,"trialDays":7,"cancelUrl":"https://support.calm.com/hc/en-us/articles/115002473607-How-to-Cancel-Your-Subscription-or-Free-Trial","freeAlt":null,"freeAltName":null},{"id":"headspace","name":"Headspace","cat":"meditation","catLabel":"명상","type":"freemium","typeLabel":"부분 무료","m":208596,"y":93661,"trialDays":14,"cancelUrl":"https://help.headspace.com/hc/en-us/articles/115008364988-How-do-I-cancel-my-subscription","freeAlt":null,"freeAltName":null},{"id":"mabo","name":"마보 (mabo)","cat":"meditation","catLabel":"명상","type":"freemium","typeLabel":"부분 무료","m":70800,"y":47000,"trialDays":7,"cancelUrl":"https://support.apple.com/ko-kr/118428","freeAlt":null,"freeAltName":null},{"id":"photopea","name":"Photopea","cat":"photo","catLabel":"사진 편집","type":"free_with_ads","typeLabel":"무료 + 광고","m":137124,"y":71420,"trialDays":0,"cancelUrl":"","freeAlt":"gimp","freeAltName":"GIMP"},{"id":"gimp","name":"GIMP","cat":"photo","catLabel":"사진 편집","type":"truly_free","typeLabel":"완전 무료","m":0,"y":0,"trialDays":0,"cancelUrl":"","freeAlt":null,"freeAltName":null},{"id":"canva","name":"캔바 (Canva)","cat":"photo","catLabel":"사진 편집","type":"freemium","typeLabel":"부분 무료","m":118800,"y":99000,"trialDays":30,"cancelUrl":"https://www.canva.com/policies/terms-of-use/","freeAlt":"gimp","freeAltName":"GIMP"},{"id":"google-keep","name":"Google Keep","cat":"notes","catLabel":"메모","type":"truly_free","typeLabel":"완전 무료","m":0,"y":0,"trialDays":0,"cancelUrl":"","freeAlt":"apple-notes","freeAltName":"Apple Notes (애플 메모)"},{"id":"apple-notes","name":"Apple Notes (애플 메모)","cat":"notes","catLabel":"메모","type":"truly_free","typeLabel":"완전 무료","m":0,"y":0,"trialDays":0,"cancelUrl":"","freeAlt":"google-keep","freeAltName":"Google Keep"},{"id":"notion","name":"Notion","cat":"notes","catLabel":"메모","type":"freemium","typeLabel":"부분 무료","m":192696,"y":160584,"trialDays":0,"cancelUrl":"https://www.notion.com/ko/help/upgrade-or-downgrade-your-plan","freeAlt":"google-keep","freeAltName":"Google Keep"},{"id":"microsoft-onenote","name":"Microsoft OneNote","cat":"notes","catLabel":"메모","type":"freemium","typeLabel":"부분 무료","m":150000,"y":125000,"trialDays":30,"cancelUrl":"https://support.microsoft.com/ko-kr/accounts-billing/subscriptions/cancel-a-microsoft-365-subscription","freeAlt":"google-keep","freeAltName":"Google Keep"},{"id":"google-one","name":"구글원 (Google One)","cat":"cloud","catLabel":"클라우드 저장소","type":"freemium","typeLabel":"부분 무료","m":28800,"y":24000,"trialDays":0,"cancelUrl":"https://support.google.com/googleone/answer/9056360","freeAlt":null,"freeAltName":null},{"id":"icloud-plus","name":"iCloud+","cat":"cloud","catLabel":"클라우드 저장소","type":"freemium","typeLabel":"부분 무료","m":13200,"y":null,"trialDays":0,"cancelUrl":"https://support.apple.com/ko-kr/108318","freeAlt":null,"freeAltName":null},{"id":"onedrive","name":"OneDrive","cat":"cloud","catLabel":"클라우드 저장소","type":"freemium","typeLabel":"부분 무료","m":150000,"y":125000,"trialDays":30,"cancelUrl":"https://support.microsoft.com/ko-kr/accounts-billing/subscriptions/cancel-a-microsoft-365-subscription","freeAlt":null,"freeAltName":null},{"id":"naver-mybox","name":"네이버 MYBOX","cat":"cloud","catLabel":"클라우드 저장소","type":"freemium","typeLabel":"부분 무료","m":19800,"y":16500,"trialDays":0,"cancelUrl":"https://help.naver.com/service/5594/contents/9110?lang=ko&osType=PC","freeAlt":null,"freeAltName":null}]}</script>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
