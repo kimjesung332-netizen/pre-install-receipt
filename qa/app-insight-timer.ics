@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gijeon-bill//2027 app bill//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:깔기 전 청구서 2027
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gbc-2027-insight-timer-remind-yearly@gijeon-bill
+DTSTAMP:20261226T141537Z
+DTSTART;TZID=Asia/Seoul:20270109T090000
+DTEND;TZID=Asia/Seoul:20270109T093000
+SUMMARY:[깔기 전 청구서] Insight Timer 해지 알림 (3일 전)
+DESCRIPTION:Insight Timer 첫 청구 2027.01.12 (화) · ₩80\,279 (연간
+  결제).\n오늘이 해지 D-3입니다. 자동 갱신을 막으려면 
+ 오늘 해지하세요.\n해지 경로: https://help.insighttimer.com/supp
+ ort/solutions/articles/67000664939-how-can-i-cancel-my-subscription-\n1년
+  청구액: ₩80\,279 · 출처: GenRank.com 2026-12-20
+URL:https://help.insighttimer.com/support/solutions/articles/67000664939-ho
+ w-can-i-cancel-my-subscription-
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insight Timer 해지 D-3 — 모레 첫 청구 ₩80\,279
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gbc-2027-insight-timer-bill-yearly@gijeon-bill
+DTSTAMP:20261226T141537Z
+DTSTART;TZID=Asia/Seoul:20270112T090000
+DTEND;TZID=Asia/Seoul:20270112T093000
+SUMMARY:[깔기 전 청구서] Insight Timer 첫 청구일 ₩80\,279
+DESCRIPTION:Insight Timer 무료 체험 종료 · 첫 청구 ₩80\,279 (
+ 연간 결제).
+URL:https://help.insighttimer.com/support/solutions/articles/67000664939-ho
+ w-can-i-cancel-my-subscription-
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insight Timer 첫 청구일 ₩80\,279
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

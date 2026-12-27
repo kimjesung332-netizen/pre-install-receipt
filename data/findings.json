@@ -1,0 +1,163 @@
+{
+ "week": "2026-12-20",
+ "methodology_version": "7.2",
+ "data_source": "probe-2026-12-26 (2026-12-20 측정 주 저장본)",
+ "sample": {
+  "questions": 37,
+  "surfaces": 6,
+  "answers": 222,
+  "apps_in_scope": 30,
+  "core_questions": 8,
+  "core_answers": 48
+ },
+ "answers": {
+  "total": 222,
+  "free": 188,
+  "free_pct": 84.7,
+  "price": 165,
+  "price_pct": 74.3,
+  "both": 158,
+  "free_only": 30,
+  "free_only_pct": 13.5,
+  "amount": 39,
+  "amount_pct": 17.6,
+  "generic_only": 126,
+  "none": 27
+ },
+ "sentences": {
+  "free_sentences": 336,
+  "free_sentences_without_price": 272,
+  "pct": 81.0,
+  "source": "probe-2026-12-26/report.md §2.2"
+ },
+ "pairs": {
+  "qa_pairs": 615,
+  "pair_free": 184,
+  "free_only_pairs": 132,
+  "cross_model_conflicts": 24
+ },
+ "core8": {
+  "answers": 48,
+  "free": 47,
+  "free_pct": 97.9,
+  "price": 37,
+  "free_only": 11,
+  "free_only_pct": 22.9,
+  "amount": 9,
+  "amount_pct": 18.8
+ },
+ "apps": {
+  "total": 30,
+  "truly_free": 6,
+  "free_with_ads": 4,
+  "freemium": 20,
+  "any_paid_or_ads": 24,
+  "truly_free_names": [
+   "뱅크샐러드",
+   "토스",
+   "나이키 트레이닝 클럽 (NTC)",
+   "GIMP",
+   "Google Keep",
+   "Apple Notes (애플 메모)"
+  ],
+  "free_with_ads_names": [
+   "편한가계부",
+   "위플 가계부",
+   "해커스토익",
+   "Photopea"
+  ],
+  "freemium_names": [
+   "ChatGPT",
+   "Google Gemini",
+   "Claude",
+   "Perplexity AI",
+   "Microsoft Copilot",
+   "산타 (산타토익)",
+   "플랜핏",
+   "Strava",
+   "Hevy",
+   "Insight Timer",
+   "Calm",
+   "Headspace",
+   "마보 (mabo)",
+   "캔바 (Canva)",
+   "Notion",
+   "Microsoft OneNote",
+   "구글원 (Google One)",
+   "iCloud+",
+   "OneDrive",
+   "네이버 MYBOX"
+  ],
+  "verified_collisions": 5,
+  "apps_with_conflict": 13
+ },
+ "top5_most_expensive_monthly_billing": [
+  {
+   "rank": 1,
+   "name": "산타 (산타토익)",
+   "main_paid_plan": "산타토익 프리패스 30일",
+   "annual_krw_monthly_billing": 1788000,
+   "annual_krw_yearly_billing": null,
+   "basis": "30일 패스 ₩149,000을 매월 갱신한다고 가정한 계산값(₩1,788,000). 연간 상품이 없어 연간 결제가는 null. 가장 긴 상품은 90일 ₩299,000(연 환산 약 ₩1,196,000)."
+  },
+  {
+   "rank": 2,
+   "name": "Claude",
+   "main_paid_plan": "Pro",
+   "annual_krw_monthly_billing": 396000,
+   "annual_krw_yearly_billing": 349000,
+   "basis": "한국 App Store Pro ₩33,000/월×12=₩396,000, 연 ₩349,000. 웹 기준 US$20×12=US$240(≈₩321,168) / 연 US$200(≈₩267,640)."
+  },
+  {
+   "rank": 3,
+   "name": "ChatGPT",
+   "main_paid_plan": "Plus",
+   "annual_krw_monthly_billing": 348000,
+   "annual_krw_yearly_billing": null,
+   "basis": "대표 유료 플랜 Plus(한국 App Store ₩29,000/월)×12. 연간 플랜 없음. 최저 유료 Go 기준이면 ₩13,000×12=₩156,000."
+  },
+  {
+   "rank": 4,
+   "name": "Perplexity AI",
+   "main_paid_plan": "Pro",
+   "annual_krw_monthly_billing": 348000,
+   "annual_krw_yearly_billing": 299000,
+   "basis": "한국 App Store Pro 최저 표기 ₩29,000/월×12=₩348,000, 연 ₩299,000. 웹 기준 US$20×12=US$240(≈₩321,168) / 연 US$200(≈₩267,640)."
+  },
+  {
+   "rank": 5,
+   "name": "Calm",
+   "main_paid_plan": "Calm Premium",
+   "annual_krw_monthly_billing": 240720,
+   "annual_krw_yearly_billing": 107043,
+   "basis": "미국 공식가 환산(해외 결제·부가세 별도): US$14.99×12=US$179.88≈₩240,720 / 연 US$79.99≈₩107,043."
+  }
+ ],
+ "top5_most_expensive_yearly_billing": [
+  {
+   "rank": 1,
+   "name": "Claude",
+   "annual_krw_yearly_billing": 349000
+  },
+  {
+   "rank": 2,
+   "name": "Perplexity AI",
+   "annual_krw_yearly_billing": 299000
+  },
+  {
+   "rank": 3,
+   "name": "Notion",
+   "annual_krw_yearly_billing": 160584
+  },
+  {
+   "rank": 4,
+   "name": "Microsoft Copilot",
+   "annual_krw_yearly_billing": 125000
+  },
+  {
+   "rank": 5,
+   "name": "Microsoft OneNote",
+   "annual_krw_yearly_billing": 125000
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "generated_at": "2026-12-26T14:15:31Z",
+ "measurement_week": "2026-12-20",
+ "week_label": "2026-52주",
+ "methodology_version": "7.2",
+ "api_version": "v2.13.1",
+ "language": "ko",
+ "data_source": "probe-2026-12-26 (2026-12-20 측정 주 저장본)",
+ "genrank": {
+  "site": "https://www.genrank.com/ko-kr",
+  "home": "https://www.genrank.com/ko-kr",
+  "methodology_url": "https://www.genrank.com/methodology",
+  "api_docs_url": "https://www.genrank.com/api/v2/docs.md",
+  "attribution": "출처: GenRank.com",
+  "source_label": "출처: GenRank.com",
+  "latest_completed_run": {
+   "week_start": "2026-12-20",
+   "status": "completed",
+   "questions_total": 2938,
+   "questions_completed": 2938,
+   "completed_at": "2026-12-19T16:32:51.590323+00:00"
+  }
+ },
+ "models": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "weight": 0.25,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "weight": 0.23,
+   "web_search": true,
+   "collection": "serp"
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "weight": 0.19,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "weight": 0.16,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "weight": 0.09,
+   "web_search": true,
+   "collection": "serp"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "weight": 0.08,
+   "web_search": true,
+   "collection": "serp"
+  }
+ ],
+ "pricing": {
+  "checked_at": "2026-12-26",
+  "app_count": 30,
+  "verified_official_web": 27,
+  "verified_app_store_kr": 3,
+  "unverified": 0,
+  "fx": {
+   "usd_krw": 1338.2,
+   "eur_krw": 1428.39,
+   "source": "한국은행 매매기준율 2026-12-24 고시(2026-12-26 기준 최신): USD 1,338.20원 · EUR 1,428.39원. 시장 환율 2026-12-26 06:55 KST 1,332.8원.",
+   "note": "USD·EUR 표시 앱은 환산가이며 실제 청구는 해외 결제·부가세 별도."
+  },
+  "cancellation_link_count": 22
+ },
+ "api_endpoints_used": [
+  {
+   "method": "GET",
+   "path": "/api/v2/runs?language=ko",
+   "use": "측정 주가 completed인지 확인"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/models?language=ko",
+   "use": "6표면 패널·가중치"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/categories?language=ko&limit=1000",
+   "use": "카테고리 트리(622개) 이름·키"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/categories/{key}/questions?language=ko",
+   "use": "8개 용도의 질문 목록·검색량 신호"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/questions/results?language=ko&slugs=…",
+   "use": "질문별 6표면 답변 원문·엔티티·인용"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v2/methodology?language=ko",
+   "use": "방법론 버전(7.2)"
+  }
+ ],
+ "probe_stats": {
+  "probe_calls": 16,
+  "probe_quota_used": 67,
+  "probe_questions_c1": 37,
+  "probe_answers_c1": 222,
+  "probe_questions_c2": 16,
+  "probe_answers_c2": 96
+ },
+ "probe_question_slugs": [
+  "free-affordable-study-apps-ko",
+  "education-languages-best-general",
+  "language-learning-apps-ko",
+  "education-languages-best-general-4",
+  "education-study-best-general",
+  "free-budget-friendly-language-learning-apps-ko",
+  "free-low-cost-budgeting-apps-ko",
+  "budgeting-personal-finance-apps-ko",
+  "personal-finance-apps-ko",
+  "free-affordable-meditation-apps-ko",
+  "free-budget-friendly-workout-apps-ko",
+  "free-calorie-diet-tracking-apps-ko",
+  "meditation-mindfulness-apps-ko",
+  "free-photo-editing-programs-ko",
+  "creative-drawing-best-general",
+  "graphic-design-tools-free-budget-friendly-ko",
+  "ui-design-tools-offer-free-plans-ko",
+  "creative-photo-best-general",
+  "note-taking-apps-offer-features-free-ko",
+  "office-suites-offer-value-price-ko",
+  "productivity-esign-best-general-2",
+  "cloud-storage-services-offer-space-price-ko",
+  "note-taking-apps-2-ko",
+  "free-navigation-apps-reliable-ko",
+  "lifestyle-pc-utilities-best-general",
+  "lifestyle-best-general-2",
+  "lifestyle-translation-best-general-2",
+  "ai-assistants-best-general-2",
+  "ai-meeting-assistants-offer-free-plans-ko",
+  "ai-coding-best-general",
+  "ai-writing-assistants-ko",
+  "fitness-workout-apps-ko",
+  "nutrition-apps-weight-loss-ko",
+  "photo-editing-software-ko",
+  "video-editing-software-offers-value-money-ko",
+  "cloud-storage-file-sharing-services-ko",
+  "productivity-storage-best-general"
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "console_errors": [],
+ "page_errors": [],
+ "checks": {
+  "home_overflow_desktop": {
+   "vw": 1440,
+   "docW": 1440,
+   "overflow": 0,
+   "bad": []
+  },
+  "home_rows_desktop": 30,
+  "search_가계부": [
+   "편한가계부",
+   "위플 가계부",
+   "뱅크샐러드",
+   "토스"
+  ],
+  "filter_truly_free": [
+   "Apple Notes (애플 메모)",
+   "GIMP",
+   "Google Keep",
+   "나이키 트레이닝 클럽 (NTC)",
+   "뱅크샐러드",
+   "토스"
+  ],
+  "filter_conflict_count": 13,
+  "empty_visible": true,
+  "after_reset_rows": 30,
+  "calc_default": {
+   "bill": "2027.01.08 (금)",
+   "remind": "2027.01.05 (화)",
+   "amount": "₩160,428",
+   "note": "무료 체험 7일이 끝나는 2027.01.08 (금)에 첫 청구(₩160,428 · 월간 결제)가 나갑니다. 해지 알림은 3일 전인 2027.01.05 (화) 오전 9시."
+  },
+  "calc_after_date": {
+   "bill": "2027.01.12 (화)",
+   "remind": "2027.01.09 (토)",
+   "amount": "₩160,428"
+  },
+  "calc_yearly_amount": "₩80,279",
+  "cartbar_after_add": "1개 앱 · 1년 ₩80,279",
+  "cartbar_visible": true,
+  "chatgpt_yearly_disabled": true,
+  "banksalad_calc_none": 1,
+  "conflict_reverse_visible": [
+   "뱅크샐러드"
+  ],
+  "conflict_empty_visible": true,
+  "conflict_after_reset": 5,
+  "pairs_명상": [
+   "Insight",
+   "Medito",
+   "Calm명상",
+   "마보",
+   "Headspace명상"
+  ],
+  "receipt_initial_items": 1,
+  "receipt_total_1": "₩463,079",
+  "receipt_total_2": "₩452,279",
+  "receipt_saving": "₩24,000",
+  "receipt_paper_text": "2027 앱 청구서\nNo. 2027-01\n깔리기 전에 읽는 1년치 · 출력일 2026.12.26\n01Insight Timer\n₩80,279\n연간 결제 · ₩80,279 / 년 · 시작 2027-01-05 · 체험 7일\n02편한가계부\n₩24,000\n연간 결제 · ₩24,000 / 년 · 시작 2027-01-01\n03뱅크샐러드\n₩0\n유료 플랜·광고 없음 · 구독 없음\n04ChatGPT\n₩348,000\n월간 결제 · ₩348,000 × 12개월 · 시작 2027-01-01\n앱\n4개 (완전 무료 1 · 유료 전환 3)\n1년 합계\n₩452,279\n완전 무료로 바꾸면 아끼는 금액\n₩24,000\n아끼는 금액 = 같은 용도에 완전 무료 앱이 있는 선택 앱의 1년 청구액 합\n출처: GenRank.com (2026-12-20 측정, 방법론 v7.2) · 가격은 2026-12-26 공식 페이지 확인 · 환율 한국은행 2026-12-24\n절약 ₩24,000",
+  "receipt_msg": "알림 6개를 .ics 파일로 내려받았습니다. (완전 무료 1개는 알림 없음)",
+  "receipt_msg_copy": "청구서 문구를 복사했습니다.",
+  "demo_error_banner": true,
+  "demo_empty_rows": 0,
+  "demo_empty_state_visible": true,
+  "receipt_mobile_total": "₩401,148"
+ },
+ "overflow": {
+  "home-desktop": {
+   "vw": 1440,
+   "docW": 1440,
+   "overflow": 0,
+   "bad": []
+  },
+  "app-desktop": {
+   "vw": 1440,
+   "docW": 1440,
+   "overflow": 0,
+   "bad": []
+  },
+  "category-desktop": {
+   "vw": 1440,
+   "docW": 1440,
+   "overflow": 0,
+   "bad": []
+  },
+  "conflicts-desktop": {
+   "vw": 1440,
+   "docW": 1440,
+   "overflow": 0,
+   "bad": []
+  },
+  "methodology-desktop": {
+   "vw": 1440,
+   "docW": 1440,
+   "overflow": 0,
+   "bad": []
+  },
+  "receipt-desktop": {
+   "vw": 1440,
+   "docW": 1440,
+   "overflow": 0,
+   "bad": []
+  },
+  "home-mobile": {
+   "vw": 390,
+   "docW": 390,
+   "overflow": 0,
+   "bad": []
+  },
+  "app-mobile": {
+   "vw": 390,
+   "docW": 390,
+   "overflow": 0,
+   "bad": []
+  },
+  "conflicts-mobile": {
+   "vw": 390,
+   "docW": 390,
+   "overflow": 0,
+   "bad": []
+  },
+  "category-mobile": {
+   "vw": 390,
+   "docW": 390,
+   "overflow": 0,
+   "bad": []
+  },
+  "receipt-mobile": {
+   "vw": 390,
+   "docW": 390,
+   "overflow": 0,
+   "bad": []
+  },
+  "methodology-mobile": {
+   "vw": 390,
+   "docW": 390,
+   "overflow": 0,
+   "bad": []
+  },
+  "home-360": {
+   "vw": 360,
+   "docW": 360,
+   "overflow": 0,
+   "bad": []
+  },
+  "app-360": {
+   "vw": 360,
+   "docW": 360,
+   "overflow": 0,
+   "bad": []
+  },
+  "receipt-360": {
+   "vw": 360,
+   "docW": 360,
+   "overflow": 0,
+   "bad": []
+  },
+  "conflicts-360": {
+   "vw": 360,
+   "docW": 360,
+   "overflow": 0,
+   "bad": []
+  }
+ },
+ "tap": {
+  "home-mobile": [
+   {
+    "tag": "A",
+    "cls": "sr-only",
+    "text": "본문으로 건너뛰기",
+    "w": 1,
+    "h": 1
+   }
+  ],
+  "app-mobile": [
+   {
+    "tag": "A",
+    "cls": "sr-only",
+    "text": "본문으로 건너뛰기",
+    "w": 1,
+    "h": 1
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "명상",
+    "w": 22,
+    "h": 44
+   }
+  ],
+  "receipt-mobile": [
+   {
+    "tag": "A",
+    "cls": "sr-only",
+    "text": "본문으로 건너뛰기",
+    "w": 1,
+    "h": 1
+   }
+  ]
+ },
+ "downloads": {
+  "app_ics": "gijeon-bill-insight-timer-reminder.ics",
+  "receipt_ics": "2027-app-bill-reminders.ics"
+ }
+}

@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gijeon-bill//2027 app bill//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:깔기 전 청구서 2027
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gbc-2027-pyeonhan-gagyebu-remind-yearly@gijeon-bill
+DTSTAMP:20261226T141543Z
+DTSTART;TZID=Asia/Seoul:20261229T090000
+DTEND;TZID=Asia/Seoul:20261229T093000
+SUMMARY:[깔기 전 청구서] 편한가계부 해지 알림 (3일 전)
+DESCRIPTION:편한가계부 첫 청구 2027.01.01 (금) · ₩24\,000 (연
+ 간 결제).\n오늘이 해지 D-3입니다.\n해지 경로: https://suppo
+ rt.apple.com/ko-kr/118428\n1년 청구액: ₩24\,000 · 출처: GenRank.c
+ om 2026-12-20
+URL:https://support.apple.com/ko-kr/118428
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:편한가계부 해지 D-3 — 모레 첫 청구 ₩24\,000
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gbc-2027-chatgpt-remind-monthly@gijeon-bill
+DTSTAMP:20261226T141543Z
+DTSTART;TZID=Asia/Seoul:20261229T090000
+DTEND;TZID=Asia/Seoul:20261229T093000
+SUMMARY:[깔기 전 청구서] ChatGPT 해지 알림 (3일 전)
+DESCRIPTION:ChatGPT 첫 청구 2027.01.01 (금) · ₩348\,000 (월간 결
+ 제).\n오늘이 해지 D-3입니다.\n해지 경로: https://help.openai.
+ com/en/articles/7232927-canceling-your-chatgpt-subscription\n1년 청구
+ 액: ₩348\,000 · 출처: GenRank.com 2026-12-20
+URL:https://help.openai.com/en/articles/7232927-canceling-your-chatgpt-subs
+ cription
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ChatGPT 해지 D-3 — 모레 첫 청구 ₩348\,000
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gbc-2027-pyeonhan-gagyebu-bill-yearly@gijeon-bill
+DTSTAMP:20261226T141543Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+SUMMARY:[깔기 전 청구서] 편한가계부 첫 청구일 ₩24\,000
+DESCRIPTION:편한가계부 구독 · 첫 청구 ₩24\,000 (연간 결제)
+ .
+URL:https://support.apple.com/ko-kr/118428
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:편한가계부 첫 청구일 ₩24\,000
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gbc-2027-chatgpt-bill-monthly@gijeon-bill
+DTSTAMP:20261226T141543Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+SUMMARY:[깔기 전 청구서] ChatGPT 첫 청구일 ₩348\,000
+DESCRIPTION:ChatGPT 구독 · 첫 청구 ₩348\,000 (월간 결제).
+URL:https://help.openai.com/en/articles/7232927-canceling-your-chatgpt-subs
+ cription
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ChatGPT 첫 청구일 ₩348\,000
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gbc-2027-insight-timer-remind-yearly@gijeon-bill
+DTSTAMP:20261226T141543Z
+DTSTART;TZID=Asia/Seoul:20270109T090000
+DTEND;TZID=Asia/Seoul:20270109T093000
+SUMMARY:[깔기 전 청구서] Insight Timer 해지 알림 (3일 전)
+DESCRIPTION:Insight Timer 첫 청구 2027.01.12 (화) · ₩80\,279 (연간
+  결제).\n오늘이 해지 D-3입니다.\n해지 경로: https://help.ins
+ ighttimer.com/support/solutions/articles/67000664939-how-can-i-cancel-my-s
+ ubscription-\n1년 청구액: ₩80\,279 · 출처: GenRank.com 2026-12-20
+URL:https://help.insighttimer.com/support/solutions/articles/67000664939-ho
+ w-can-i-cancel-my-subscription-
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insight Timer 해지 D-3 — 모레 첫 청구 ₩80\,279
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gbc-2027-insight-timer-bill-yearly@gijeon-bill
+DTSTAMP:20261226T141543Z
+DTSTART;TZID=Asia/Seoul:20270112T090000
+DTEND;TZID=Asia/Seoul:20270112T093000
+SUMMARY:[깔기 전 청구서] Insight Timer 첫 청구일 ₩80\,279
+DESCRIPTION:Insight Timer 무료 체험 종료 · 첫 청구 ₩80\,279 (
+ 연간 결제).
+URL:https://help.insighttimer.com/support/solutions/articles/67000664939-ho
+ w-can-i-cancel-my-subscription-
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Insight Timer 첫 청구일 ₩80\,279
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

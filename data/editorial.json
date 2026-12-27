@@ -1,0 +1,293 @@
+{
+  "note": "화면 문구·앱별 한 줄 요약·체험 일수는 사람이 공식 가격표(apps_pricing.json)를 읽고 직접 쓴 편집 원고다. 수치·인용문은 build_data.py가 원자료에서 그대로 가져온다.",
+  "checked_at": "2026-12-26",
+  "categories": [
+    {
+      "key": "software-ai-assistants",
+      "slug": "ai-chatbot",
+      "label": "AI 챗봇",
+      "short": "AI 챗봇",
+      "intro": "무료로 쓸 수 있는 AI 챗봇 5개를 공식 가격표로 다시 계산했습니다. 유료 플랜이 없는 앱은 0개. 가장 싼 유료 전환은 Google AI Plus 연 ₩75,000, 가장 비싼 대표 플랜은 Claude Pro 연 ₩349,000입니다.",
+      "note": "무료는 쓰는 양이 제한되고, 이미지·음성·딥리서치처럼 조금만 더 쓰면 유료 요금제로 넘어갑니다. 웹은 달러 결제, 한국 앱스토어는 원화 가격이 따로 붙습니다."
+    },
+    {
+      "key": "software-finance-budgeting",
+      "slug": "budgeting",
+      "label": "가계부",
+      "short": "가계부",
+      "intro": "가계부 4개 중 절반(뱅크샐러드·토스)이 구독 없는 완전 무료입니다. 나머지 둘은 광고가 붙고, 광고를 떼거나 자산을 더 넣으려면 월 ₩2,500~₩2,900을 냅니다.",
+      "note": "이 질문은 AI 답변이 실제 가격과 가장 크게 어긋난 곳입니다. Claude Haiku 5.5는 편한가계부를 '완전 무료'라고 소개했고, 뱅크샐러드는 반대로 '일부 유료'라고 말했습니다."
+    },
+    {
+      "key": "software-education-languages",
+      "slug": "toeic",
+      "label": "토익 공부",
+      "short": "토익·어학",
+      "intro": "토익 앱 2개 중 완전 무료는 0개. 해커스토익은 광고 붙은 무료 앱(본 앱 구독 없음)이고, 산타는 유료 패스 중심이라 30일 ₩149,000을 매달 갱신하면 1년 ₩1,788,000입니다.",
+      "note": "산타는 웹 요금 페이지 없이 한국 앱스토어 인앱 목록만 확인됩니다. 90일 ₩299,000처럼 긴 상품을 사면 1년 환산액은 약 ₩1,196,000으로 줄지만, 여전히 가장 비쌉니다."
+    },
+    {
+      "key": "software-health-fitness",
+      "slug": "fitness",
+      "label": "운동",
+      "short": "운동",
+      "intro": "운동 앱 4개 중 완전 무료는 나이키 트레이닝 클럽 하나. 나머지는 기록까지는 무료, 분석과 코치 기능부터 유료입니다.",
+      "note": "Strava는 한국 앱스토어·구글플레이에서 내려가 원화 가격이 없습니다. 미국 공식가를 한국은행 환율로 환산한 값입니다."
+    },
+    {
+      "key": "software-health-meditation",
+      "slug": "meditation",
+      "label": "명상",
+      "short": "명상",
+      "intro": "명상 앱 4개에는 완전 무료가 없습니다. 모두 무료 한도와 유료 구독이 있고, 가장 싼 유료 전환은 마보 12개월 ₩47,000입니다.",
+      "note": "Calm·Headspace·Insight Timer는 달러 결제라 원화는 환산 값입니다. Calm과 Headspace는 월간 결제로 1년을 내면 연간 결제의 두 배가 넘습니다."
+    },
+    {
+      "key": "software-creative-photo",
+      "slug": "photo",
+      "label": "사진 편집",
+      "short": "사진 편집",
+      "intro": "사진 편집 3개 중 완전 무료는 GIMP 하나. Photopea는 광고 붙은 무료에 기간제 Premium, 캔바는 무료 5GB 뒤에 월 ₩9,900·연 ₩99,000이 기다립니다.",
+      "note": "Photopea Premium은 구독이 아니라 30일·90일·365일 일회성 결제입니다. 자동 갱신이 없으니 해지할 것도 없습니다."
+    },
+    {
+      "key": "software-productivity-notes",
+      "slug": "notes",
+      "label": "메모",
+      "short": "메모",
+      "intro": "메모 4개 중 Google Keep과 Apple Notes가 유료 플랜 없는 완전 무료. Notion은 1인 5,000블록 한도 뒤에 Plus(연 ₩160,584), OneNote는 Microsoft 365로 이어집니다.",
+      "note": "Notion은 공식 문서끼리 블록 한도가 상충합니다. 도움말은 '1인 워크스페이스 5,000블록', 가격 페이지 FAQ는 '개인 사용자는 블록 무제한'이라고 적습니다."
+    },
+    {
+      "key": "software-productivity-storage",
+      "slug": "cloud",
+      "label": "클라우드 저장소",
+      "short": "클라우드",
+      "intro": "클라우드 저장소 4개에는 완전 무료가 없습니다. 무료 용량은 5GB~30GB, 넘으면 월 ₩1,100부터. 가장 싼 1년은 iCloud+ 50GB ₩13,200입니다.",
+      "note": "무료 15GB·5GB를 다 쓰기 전에 앱을 깔면 이 줄은 0원입니다. 하지만 iCloud+와 구글원은 무료 용량이 가장 빨리 차는 곳입니다."
+    }
+  ],
+  "apps": {
+    "chatgpt": {
+      "free_short": "텍스트 채팅은 무제한, 파일·이미지·음성·딥리서치는 한도",
+      "one_liner": "무료로도 텍스트 채팅은 됩니다. 이미지·음성·딥리서치가 아쉬워지는 순간 Plus 월 ₩29,000. 연간 상품은 없고, 싼 유료 Go는 광고가 붙을 수 있습니다.",
+      "trial_days": 0,
+      "trial_note": "Free 플랜 상시 무료. 유료로 바꾸면 결제 즉시 청구.",
+      "terms": "챗지피티 ChatGPT OpenAI"
+    },
+    "google-gemini": {
+      "free_short": "5시간 단위 표준 한도 · 구글 계정 15GB 공유",
+      "one_liner": "무료는 5시간마다 갱신되는 표준 한도. AI Plus는 월 ₩7,500, 연간이면 ₩75,000으로 2개월 값이 빠집니다.",
+      "trial_days": 0,
+      "trial_note": "상시 무료 플랜. Google One 무료 체험은 대상·기간 한정 프로모션.",
+      "terms": "제미나이 Gemini 구글"
+    },
+    "claude": {
+      "free_short": "5시간·주간 사용량 제한",
+      "one_liner": "무료는 5시간·주간 한도. 한국 앱스토어 Pro는 월 ₩33,000, 연 ₩349,000. 웹(US$20/월)으로 내면 1년 ₩321,168로 조금 더 쌉니다.",
+      "trial_days": 0,
+      "trial_note": "Free 플랜 상시 무료. 체험 기간 없음.",
+      "terms": "클로드 Anthropic"
+    },
+    "perplexity": {
+      "free_short": "제한적 주간 사용량 · 기본 모델",
+      "one_liner": "무료는 주간 사용량 제한. Pro는 한국 앱스토어 월 ₩29,000·연 ₩299,000, 웹은 US$20·US$200. 계정마다 뜨는 가격이 달라 결제 화면을 확인해야 합니다.",
+      "trial_days": 0,
+      "trial_note": "상시 무료 플랜. 프로모션 체험은 시기별.",
+      "terms": "퍼플렉시티 Perplexity"
+    },
+    "microsoft-copilot": {
+      "free_short": "무료 채팅은 한도 있음 · 문서 통합은 유료",
+      "one_liner": "웹 채팅은 로그인 없이도 무료. Word·Excel 안 Copilot이 필요해지면 Microsoft 365 Personal 월 ₩12,500, 연 ₩125,000입니다.",
+      "trial_days": 30,
+      "trial_note": "Microsoft 365 Personal·Family·Premium 1개월 무료 체험. 제공 여부와 자격은 혜택·지역에 따라 다르고 결제 정보가 필요합니다.",
+      "terms": "코파일럿 Copilot Microsoft 365"
+    },
+    "banksalad": {
+      "free_short": "전 기능 무료 · 구독 없음",
+      "one_liner": "마이데이터로 계좌·카드를 붙여 쓰는 가계부. 공식 고객센터는 '앱 다운로드 및 인앱 결제 모두 무료'라고 못 박습니다. 1년 청구액 ₩0.",
+      "trial_days": 0,
+      "trial_note": "구독 없음. 유전자 검사 등 별도 상품만 유료.",
+      "terms": "뱅크샐러드 BankSalad"
+    },
+    "pyeonhan-gagyebu": {
+      "free_short": "광고 포함 · 자산 15개 제한",
+      "one_liner": "무료판은 광고가 붙고 자산이 15개까지만 들어갑니다. 광고를 떼거나 자산을 더 넣으려면 프리미엄 월 ₩2,900, 연 ₩24,000.",
+      "trial_days": 0,
+      "trial_note": "무료 체험 없음. 프리미엄 구독은 결제 즉시 시작합니다.",
+      "terms": "편한가계부 Realbyte 머니매니저"
+    },
+    "toss": {
+      "free_short": "소비 탭 가계부 무료 · 구독 없음",
+      "one_liner": "토스 앱 안 '소비' 탭에서 계좌·카드 지출을 자동으로 모아 줍니다. 가계부 구독은 없습니다. 토스프라임(월 ₩5,900)은 포인트 멤버십이라 별개입니다.",
+      "trial_days": 0,
+      "trial_note": "해당 없음. 가계부 기능 무료.",
+      "terms": "토스 Toss 소비"
+    },
+    "weple": {
+      "free_short": "광고 포함 · 기본 기능 전부 무료",
+      "one_liner": "기본 가계부는 무료지만 광고가 붙습니다. 광고를 없애고 가계부를 여러 개 쓰려면 Pro 월 ₩2,500, 연 ₩16,000, 평생 ₩32,000.",
+      "trial_days": 0,
+      "trial_note": "무료 체험 없음. 무료 플랜 상시.",
+      "terms": "위플가계부 Weple"
+    },
+    "hackers-toeic": {
+      "free_short": "광고 포함 · 매일 학습 콘텐츠",
+      "one_liner": "본 앱에는 정기 구독이 없습니다. 광고가 붙는 무료 앱이고, 돈은 별도 앱 이용권(기출보카 365일 ₩14,000)이나 강의에 들어갑니다.",
+      "trial_days": 0,
+      "trial_note": "해당 없음. 무료 앱 + 인앱 결제.",
+      "terms": "해커스 토익 Hackers"
+    },
+    "santa": {
+      "free_short": "진단 테스트·일부 학습만 무료",
+      "one_liner": "무료 다운로드지만 전체 학습과 모의고사는 유료 패스입니다. 30일 프리패스 ₩149,000을 매달 갱신하면 1년 ₩1,788,000 — 이 청구서에서 가장 큰 금액입니다.",
+      "trial_days": 0,
+      "trial_note": "상시 무료 체험 표기 없음. 유료 패스 결제 후 이용.",
+      "terms": "산타토익 Santa 토익"
+    },
+    "nike-training-club": {
+      "free_short": "200개 이상 운동·영상 전부 무료",
+      "one_liner": "프리미엄 라벨을 없애고 200개 넘는 운동과 영상을 Nike 회원에게 전부 무료로 엽니다. 유료 플랜도 광고도 없습니다.",
+      "trial_days": 0,
+      "trial_note": "해당 없음. Nike 회원 계정만 있으면 됩니다(무료).",
+      "terms": "나이키 NTC Nike Training Club"
+    },
+    "planfit": {
+      "free_short": "루틴·기록은 무료(광고) · AI 코치는 유료",
+      "one_liner": "무료로도 루틴과 운동 기록은 됩니다. 음성 AI 코치·회복 분석이 필요하면 프리미엄 7일 체험 뒤 월 ₩10,900, 연 ₩64,900.",
+      "trial_days": 7,
+      "trial_note": "프리미엄 7일 무료 체험. 끝나면 자동으로 유료 전환되고 Apple·Google 계정당 1회입니다.",
+      "terms": "플랜핏 Planfit"
+    },
+    "strava": {
+      "free_short": "활동 기록·커뮤니티만 무료",
+      "one_liner": "기록은 무료, 분석과 훈련 기능은 Individual 구독입니다. 30일 체험 뒤 US$11.99/월(1년 ₩192,540) 또는 US$79.99/년(₩107,043)으로 환산됩니다. 한국 스토어에선 내려갔습니다.",
+      "trial_days": 30,
+      "trial_note": "30일 무료 체험($0). 끝나면 자동으로 유료 전환합니다.",
+      "terms": "스트라바 Strava 러닝 사이클"
+    },
+    "hevy": {
+      "free_short": "기록 무제한·광고 없음 · 루틴 4개",
+      "one_liner": "무료도 기록 무제한에 광고 없음. 루틴과 운동을 더 담고 싶을 때 Pro US$2.99/월, 연 US$23.99(₩32,103)로 환산됩니다.",
+      "trial_days": 0,
+      "trial_note": "무료 체험이 있다고만 안내되고 일수는 공식 페이지에 없습니다(미확인).",
+      "terms": "헤비 Hevy 헬스"
+    },
+    "insight-timer": {
+      "free_short": "30만+ 명상 무료(광고) · 오프라인은 유료",
+      "one_liner": "30만 개가 넘는 명상은 무료지만 광고가 붙습니다. MemberPlus는 월 US$9.99·연 US$59.99(₩80,279). 7일 체험은 연간 플랜 기준이고, 취소하지 않으면 연 ₩80,279가 청구됩니다.",
+      "trial_days": 7,
+      "trial_note": "7일 무료 체험. 체험 시작 시 연간 플랜 기준, 종료 전 미취소 시 연 US$59.99 청구.",
+      "terms": "인사이트 타이머 Insight Timer 명상"
+    },
+    "calm": {
+      "free_short": "무료 콘텐츠 일부 · 7일 체험",
+      "one_liner": "무료로 열린 콘텐츠는 일부뿐. 7일 체험 뒤 연 US$79.99(₩107,043)가 자동 청구됩니다. 월 결제로 1년을 내면 ₩240,720 — 연간의 두 배가 넘습니다.",
+      "trial_days": 7,
+      "trial_note": "7일 무료 체험 후 연 US$79.99 자동 청구. 웹 가입은 14일 체험.",
+      "terms": "캄 Calm 명상 수면"
+    },
+    "headspace": {
+      "free_short": "일부 무료 + 14일 체험",
+      "one_liner": "체험은 연간 14일, 월간 7일. Solo는 월 US$12.99·연 US$69.99(₩93,661). 월 결제 1년이면 ₩208,596으로 연간의 두 배가 넘습니다.",
+      "trial_days": 14,
+      "trial_note": "연간 14일 무료 체험, 월간 7일.",
+      "terms": "헤드스페이스 Headspace 명상"
+    },
+    "mabo": {
+      "free_short": "일부 명상만 무료 · 7일 입문 과정",
+      "one_liner": "한국어 명상 1,000개 이상은 구독입니다. 1개월 멤버십 ₩5,900, 12개월 ₩47,000. 연간이 월간의 절반값입니다.",
+      "trial_days": 7,
+      "trial_note": "7일 입문 과정 무료 체험(Google AI Overviews가 언급, 공식 안내는 앱 구독 화면 확인).",
+      "terms": "마보 mabo 명상"
+    },
+    "photopea": {
+      "free_short": "전 기능 무료(광고) · PeaDrive 0.5GB",
+      "one_liner": "웹에서 포토샵 파일을 여는 편집기. 무료는 광고가 붙고, Premium은 구독이 아니라 기간제 일회성 결제입니다. €8/30일, €50/365일(₩71,420).",
+      "trial_days": 0,
+      "trial_note": "해당 없음. 자동 갱신 없음 — 기간이 끝나면 무료 계정으로 돌아갑니다.",
+      "terms": "포토피아 Photopea 사진 편집"
+    },
+    "gimp": {
+      "free_short": "전 기능 무료 · 오픈소스(GPL)",
+      "one_liner": "오픈소스 데스크톱 편집기. 모든 기능이 무료고 광고도 유료 플랜도 없습니다. 기부는 선택입니다.",
+      "trial_days": 0,
+      "trial_note": "해당 없음. 구독 없음.",
+      "terms": "김프 GIMP 사진 편집"
+    },
+    "canva": {
+      "free_short": "스토리지 5GB · AI 제한적",
+      "one_liner": "무료는 스토리지 5GB에 AI 사용도 제한. Pro 30일 체험 뒤 월 ₩9,900 또는 연 ₩99,000(VAT 포함). 앱스토어에선 월 ₩14,000·연 ₩129,000이 뜹니다.",
+      "trial_days": 30,
+      "trial_note": "Canva Pro 30일 무료 체험(대상 계정). 체험 중 AI 사용 한도는 무료와 같습니다.",
+      "terms": "캔바 Canva 디자인"
+    },
+    "google-keep": {
+      "free_short": "전 기능 무료 · 구글 계정 15GB",
+      "one_liner": "구글 계정만 있으면 모든 메모 기능이 무료. 유료 플랜이 없습니다. 메모가 15GB를 넘으면 Google One을 따로 내야 합니다.",
+      "trial_days": 0,
+      "trial_note": "해당 없음. 구독 없음.",
+      "terms": "구글 킵 Google Keep 메모"
+    },
+    "apple-notes": {
+      "free_short": "전 기능 무료 · iCloud 무료 5GB",
+      "one_liner": "애플 기기 기본 메모 앱. 앱값은 ₩0입니다. 다만 iCloud 동기화는 무료 5GB를 넘는 순간 iCloud+로 넘어갑니다.",
+      "trial_days": 0,
+      "trial_note": "해당 없음. 구독 없음.",
+      "terms": "애플 메모 Apple Notes"
+    },
+    "notion": {
+      "free_short": "1인 5,000블록·512MB (FAQ엔 무제한 문구도)",
+      "one_liner": "개인용은 무료지만 공식 도움말은 1인 워크스페이스 블록 한도를 5,000개로 적습니다(가격 FAQ엔 '개인 무제한'이라 상충). Plus는 월 US$12·연 US$10/좌석(연 ₩160,584).",
+      "trial_days": 0,
+      "trial_note": "Plus 체험 없음. 비즈니스 플랜만 팀 단위 30일 체험.",
+      "terms": "노션 Notion 메모"
+    },
+    "microsoft-onenote": {
+      "free_short": "앱 무료 · 프리미엄은 Microsoft 365",
+      "one_liner": "원노트 앱 자체는 웹·모바일·데스크톱 다 무료. 프리미엄 기능이 필요하면 Microsoft 365 Basic 월 ₩2,900(연 ₩29,900)부터, 대표 플랜 Personal은 연 ₩125,000.",
+      "trial_days": 30,
+      "trial_note": "Microsoft 365 1개월 무료 체험. 대상·지역 한정, 카드 필요.",
+      "terms": "원노트 OneNote Microsoft 365"
+    },
+    "google-one": {
+      "free_short": "무료 15GB",
+      "one_liner": "무료는 15GB. Basic 100GB는 월 ₩2,400, 연 ₩24,000으로 2개월 값이 빠집니다. 연간 결제가 월간의 10개월 값입니다.",
+      "trial_days": 0,
+      "trial_note": "상시 체험 없음. Google One 무료 체험은 대상·기간 한정 프로모션.",
+      "terms": "구글원 구글 원 Google One 클라우드"
+    },
+    "icloud-plus": {
+      "free_short": "무료 5GB",
+      "one_liner": "무료 5GB로 부족해지는 순간 시작됩니다. 50GB 월 ₩1,100(1년 ₩13,200), 연간 결제는 없습니다. 2TB면 1년 ₩168,000.",
+      "trial_days": 0,
+      "trial_note": "무료 체험 없음. 월간 결제만.",
+      "terms": "아이클라우드 iCloud 클라우드"
+    },
+    "onedrive": {
+      "free_short": "무료 5GB",
+      "one_liner": "무료는 5GB. 스토리지만 늘리는 Basic 100GB는 월 ₩2,900·연 ₩29,900, 대표 플랜 Personal 1TB는 월 ₩12,500·연 ₩125,000. 해지하면 다시 5GB로 줄어듭니다.",
+      "trial_days": 30,
+      "trial_note": "Microsoft 365 1개월 무료 체험. 대상·지역 한정, 카드 필요.",
+      "terms": "원드라이브 OneDrive 클라우드"
+    },
+    "naver-mybox": {
+      "free_short": "무료 30GB",
+      "one_liner": "무료 30GB로 시작. 80GB는 월 ₩1,650, 연 ₩16,500. 웹 결제가 스토어 수수료가 없어 가장 쌉니다.",
+      "trial_days": 0,
+      "trial_note": "무료 체험 없음.",
+      "terms": "네이버 마이박스 MYBOX 클라우드"
+    }
+  },
+  "collision_direction": {
+    "forward": "AI가 실제보다 싸게 말함",
+    "reverse": "AI가 실제보다 비싸게 말함 (역방향)"
+  },
+  "collision_short_claims": {
+    "pyeonhan-gagyebu": "무료판은 광고가 붙고 자산 15개까지. 광고를 떼거나 자산을 더 넣으려면 프리미엄 월 ₩2,900·연 ₩24,000, 광고제거 일회성 ₩9,900.",
+    "weple": "기본 기능은 무료지만 광고가 붙습니다. Pro 월 ₩2,500·연 ₩16,000·평생 ₩32,000.",
+    "notion": "무료 워크스페이스는 블록 한도가 있습니다. 도움말 기준 1인 5,000블록(2인 이상 1,000블록). Plus는 월 US$12·연 US$10/좌석.",
+    "insight-timer": "무료 라이브러리(30만+)는 진짜 무료지만 광고가 붙고, MemberPlus US$9.99/월·US$59.99/년, 7일 무료 체험.",
+    "banksalad": "고객센터: '앱 다운로드 및 인 앱 결제 모두 무료인 앱'. 유료 구독 없음. 유전자 검사 등 별도 상품만 유료."
+  }
+}
